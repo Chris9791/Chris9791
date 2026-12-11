@@ -48,6 +48,7 @@ Da giugno 2023 lavoro su applicazioni per la Pubblica Amministrazione (ANAC – 
 </p>
 
 <p align="center"><sub><b>// DATABASE</b></sub><br/>
+<img src="https://img.shields.io/badge/Oracle-0B1622?style=for-the-badge&logo=oracle&logoColor=00E5FF" alt="Oracle"/>
 <img src="https://img.shields.io/badge/SQL%20Server-0B1622?style=for-the-badge&logo=microsoftsqlserver&logoColor=00E5FF" alt="SQL Server"/>
 <img src="https://img.shields.io/badge/MySQL-0B1622?style=for-the-badge&logo=mysql&logoColor=00E5FF" alt="MySQL"/>
 <img src="https://img.shields.io/badge/MongoDB-0B1622?style=for-the-badge&logo=mongodb&logoColor=00E5FF" alt="MongoDB"/>
