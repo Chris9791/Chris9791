@@ -21,7 +21,7 @@ Da giugno 2023 lavoro su applicazioni per la Pubblica Amministrazione (ANAC – 
 - 🧭 Da maggio 2026 sono Team Leader della sezione **Sanzionatorio** per **Roma Capitale**, Dipartimento Risorse Economiche (Sistemi Informativi S.r.l.)
 - 🔧 Mi piace rimettere in ordine i flussi: gestione degli errori, integrazioni, migrazioni
 - 🎨 Vengo dal disegno e dall'elaborazione paghe: sono arrivato al codice con l'Academy Java di Openjobmetis (2022 – 2023), e non sono più tornato indietro
-- 🌱 Sto approfondendo **React** e **Next.js**, e ho in programma dei corsi su **Docker** e **Kubernetes**
+- 🌱 Sto approfondendo **React**, **TypeScript** e **Next.js**, e ho in programma dei corsi su **Docker** e **Kubernetes**
 
 <p align="center"><img src="assets/h-stack.svg" alt="Stack" width="100%"/></p>
 
@@ -42,9 +42,9 @@ Da giugno 2023 lavoro su applicazioni per la Pubblica Amministrazione (ANAC – 
 
 <p align="center"><sub><b>// FRONTEND</b></sub><br/>
 <img src="https://img.shields.io/badge/JSF%20%2B%20PrimeFaces-0B1622?style=for-the-badge" alt="JSF + PrimeFaces"/>
-<img src="https://img.shields.io/badge/React-0B1622?style=for-the-badge&logo=react&logoColor=00E5FF" alt="React"/>
+<img src="https://img.shields.io/badge/React%20%28in%20studio%29-0B1622?style=for-the-badge&logo=react&logoColor=00E5FF" alt="React (in studio)"/>
 <img src="https://img.shields.io/badge/Next.js%20%28in%20studio%29-0B1622?style=for-the-badge&logo=nextdotjs&logoColor=00E5FF" alt="Next.js (in studio)"/>
-<img src="https://img.shields.io/badge/TypeScript-0B1622?style=for-the-badge&logo=typescript&logoColor=00E5FF" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/TypeScript%20%28in%20studio%29-0B1622?style=for-the-badge&logo=typescript&logoColor=00E5FF" alt="TypeScript (in studio)"/>
 </p>
 
 <p align="center"><sub><b>// DATABASE</b></sub><br/>
@@ -69,6 +69,7 @@ Da giugno 2023 lavoro su applicazioni per la Pubblica Amministrazione (ANAC – 
 `05/2026 – oggi` · Cliente Roma Capitale, Dipartimento Risorse Economiche, sezione Sanzionatorio
 
 - Coordino il team della sezione Sanzionatorio nella gestione dell'esercizio (manutenzione correttiva) e nelle manutenzioni adeguative
+- Ho seguito diverse **MAD** (manutenzioni adeguative): attivazione di nuovi **dispositivi di rilevamento delle infrazioni**, miglioramento della **gestione transazionale** dei processi e **svecchiamento dei dati**
 
 ### ◆ Java Backend Developer · Sistemi Informativi S.r.l.
 `06/2023 – oggi` · In somministrazione tramite Openjobmetis fino al 05/2024, poi assunto direttamente
@@ -76,6 +77,7 @@ Da giugno 2023 lavoro su applicazioni per la Pubblica Amministrazione (ANAC – 
 **▸ Cliente Roma Capitale, Dipartimento Risorse Economiche** · `10/2024 – oggi`
 
 - Manutenzione correttiva, adeguativa ed evolutiva di applicazioni Java in produzione, sia su un monolite legacy (Java 8, JBoss EAP 6.4, MyBatis, JSF con PrimeFaces) sia su microservizi (Java 21, Spring Boot, MyBatis e Hibernate, Kubernetes)
+- Ho fatto parte del team che ha **reingegnerizzato il processo di creazione dei verbali** delle infrazioni, integrando servizi esterni come **Motorizzazione Civile** e **ACI**: un'elaborazione **a eventi**, atomica per singola richiesta, che in caso di errore evita di annullare e rielaborare interi lotti da migliaia di richieste
 - Ho implementato la **gestione degli errori di comunicazione** nell'invio degli atti verso **SEND**, la piattaforma di notifiche digitali della PA
 - Ho **reingegnerizzato il flusso degli esiti di notifica** nell'applicativo Pro.Sa.
 - Gestisco e configuro l'ambiente **Jenkins** per le build da repository Git
@@ -90,7 +92,7 @@ Da giugno 2023 lavoro su applicazioni per la Pubblica Amministrazione (ANAC – 
 
 <p align="center"><img src="assets/h-short.svg" alt="In short" width="100%"/></p>
 
-> 🇬🇧 Java Backend Developer and Team Leader in Italy. I work on public-sector applications: legacy Java 8 / JBoss monoliths and Java 21 / Spring Boot microservices on Kubernetes. Since June 2023 I've worked for ANAC (Italian National Anti-Corruption Authority) and Roma Capitale; team leader since May 2026. Currently learning React and Next.js, with Docker and Kubernetes courses planned. Past work includes Keycloak SSO, an Alfresco 4 → 7 document migration and ActiveMQ integrations.
+> 🇬🇧 Java Backend Developer and Team Leader in Italy. I work on public-sector applications: legacy Java 8 / JBoss monoliths and Java 21 / Spring Boot microservices on Kubernetes. Since June 2023 I've worked for ANAC (Italian National Anti-Corruption Authority) and Roma Capitale; team leader since May 2026. I helped re-engineer the fines-notice process into event-driven, per-request atomic processing integrated with national vehicle registries. Currently learning React, TypeScript and Next.js, with Docker and Kubernetes courses planned. Past work includes Keycloak SSO, an Alfresco 4 → 7 document migration and ActiveMQ integrations.
 
 <p align="center"><img src="assets/h-contact.svg" alt="Contatti" width="100%"/></p>
 
