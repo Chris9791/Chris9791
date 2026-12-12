@@ -34,7 +34,7 @@ Da giugno 2023 lavoro su applicazioni per la Pubblica Amministrazione (ANAC – 
 <img src="https://img.shields.io/badge/REST%20API-0B1622?style=for-the-badge" alt="REST API"/>
 </p>
 
-<p align="center"><sub><b>// SICUREZZA, DOCUMENTI E MESSAGGISTICA</b></sub><br/>
+<p align="center"><sub><b>// SICUREZZA, DOCUMENTI E QUEUE</b></sub><br/>
 <img src="https://img.shields.io/badge/Keycloak%20%2F%20RH--SSO-0B1622?style=for-the-badge&logo=keycloak&logoColor=00E5FF" alt="Keycloak / RH-SSO"/>
 <img src="https://img.shields.io/badge/Alfresco-0B1622?style=for-the-badge" alt="Alfresco"/>
 <img src="https://img.shields.io/badge/ActiveMQ-0B1622?style=for-the-badge&logo=apache&logoColor=00E5FF" alt="ActiveMQ"/>
