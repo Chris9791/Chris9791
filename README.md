@@ -20,7 +20,7 @@ Da giugno 2023 lavoro su applicazioni per la Pubblica Amministrazione (ANAC – 
 
 - 🧭 Da maggio 2026 sono Team Leader della sezione **Sanzionatorio** per **Roma Capitale**, Dipartimento Risorse Economiche (Sistemi Informativi S.r.l.)
 - 🔧 Mi piace rimettere in ordine i flussi: gestione degli errori, integrazioni, migrazioni
-- 🎨 Vengo dal disegno e dall'elaborazione paghe: sono arrivato al codice con l'Academy Java di Openjobmetis (2022 – 2023), e non sono più tornato indietro
+- 🎨 Vengo dal disegno e dall'elaborazione paghe: sono arrivato al codice nel 2022 con l'Hackademy di Aulab e poi, da febbraio ad aprile 2023, con l'Academy Java di Openjobmetis. Da lì non sono più tornato indietro
 - 🌱 Sto approfondendo **React**, **TypeScript** e **Next.js**, e ho in programma dei corsi su **Docker** e **Kubernetes**
 
 <p align="center"><img src="assets/h-stack.svg" alt="Stack" width="100%"/></p>
